@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="GNN4FOA_studio_README.gif"
+    src="docs/images/Processo_Registrazione_Scene.gif"
     alt="GNN4FOA - Real-time 6DoF spatial audio rendering through a virtual acoustic twin"
     width="900"
   />
