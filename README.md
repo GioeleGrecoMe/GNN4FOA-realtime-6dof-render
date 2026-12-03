@@ -271,14 +271,14 @@ If you use GNN4FOA or the proposed method in your research, please cite the foll
 ### BibTeX
 
 ```bibtex
-@misc{greco2026gnn4foa,
-  title={Graph Neural Network for Wide-Area 6DoF Ambisonic Rendering},
-  author={Greco, Gioele and Marri, Filippo and Pezzoli, Mirco and Antonacci, Fabio},
-  year={2026},
-  eprint={2610.35741},
-  archivePrefix={arXiv},
-  primaryClass={cs.SD},
-  url={https://arxiv.org/abs/2610.35741}
+@inproceedings{greco2026gnn4foa,
+  title     = {Graph Neural Network for Wide-Area {6DoF} Ambisonic Rendering},
+  author    = {Greco, Gioele and Marri, Filippo and Pezzoli, Mirco and Antonacci, Fabio},
+  booktitle = {Proceedings of the 19th International Workshop on Acoustic Signal Enhancement (IWAENC)},
+  year      = {2026},
+  address   = {Cremona, Italy},
+  month     = {sep},
+  note      = {arXiv preprint arXiv:2610.35741}
 }
 ```
 
